@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Reserva una consulta medica general virtual o presencial con atencion profesional, confidencial y respuesta rapida."
+    >
+    <title>Consulta Medica General | Consultas Medicas Virtuales</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__noise" aria-hidden="true"></div>
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <section class="hero__content reveal" aria-labelledby="hero-title">
+          <p class="badge"><span aria-hidden="true">●</span> PRESENCIAL · VIRTUAL</p>
+          <h1 id="hero-title">Consulta Médica General</h1>
+          <p class="hero__subtitle">Atención médica profesional desde donde estés</p>
+
+          <ul class="hero__checks" aria-label="Beneficios principales">
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M5 12.5 9.5 17 19 7"></path>
+                </svg>
+              </span>
+              <span>Resultados el mismo día</span>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M5 12.5 9.5 17 19 7"></path>
+                </svg>
+              </span>
+              <span>Médicos certificados</span>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M5 12.5 9.5 17 19 7"></path>
+                </svg>
+              </span>
+              <span>Sin colas, sin esperas</span>
+            </li>
+          </ul>
+
+          <div class="hero__actions">
+            <a class="button button--primary button--hero" href="#reservar">Reservar mi cita</a>
+          </div>
+        </section>
+
+        <figure class="hero__visual reveal" aria-label="Medico para consulta virtual">
+          <div class="hero__image">
+            <img src="img/hero-doctor.jpg" alt="Medico listo para una consulta virtual">
+            <div class="hero__image-fallback" aria-hidden="true">
+              <svg viewBox="0 0 180 220" focusable="false">
+                <circle cx="90" cy="58" r="34"></circle>
+                <path d="M45 190v-38c0-31 20-55 45-55s45 24 45 55v38"></path>
+                <path d="M65 116h50l-12 34H77l-12-34Z"></path>
+                <path d="M58 158h64"></path>
+              </svg>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </header>
+
+    <main>
+      <section class="stats reveal" aria-label="Indicadores de atencion">
+        <div class="stats__inner">
+          <article class="stat">
+            <strong>500+</strong>
+            <span>Pacientes atendidos</span>
+          </article>
+          <article class="stat">
+            <strong>4.9★</strong>
+            <span>Calificación promedio</span>
+          </article>
+          <article class="stat">
+            <strong>30min</strong>
+            <span>Por sesión</span>
+          </article>
+          <article class="stat">
+            <strong>2hrs</strong>
+            <span>Tiempo de respuesta</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="services" aria-labelledby="services-title">
+        <div class="section-bg section-bg--services" aria-hidden="true"></div>
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Atención completa</p>
+            <h2 id="services-title">¿Qué incluye tu consulta?</h2>
+          </div>
+
+          <div class="services__grid">
+            <article class="service-card reveal">
+              <span class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/>
+                  <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/>
+                  <circle cx="20" cy="10" r="2"/>
+                </svg>
+              </span>
+              <h3>Diagnóstico médico</h3>
+              <p>Evaluación profesional de tus síntomas y orientación clara para el siguiente paso.</p>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                  <polyline points="10 9 9 9 8 9"/>
+                </svg>
+              </span>
+              <h3>Receta digital</h3>
+              <p>Indicación médica enviada por canal digital cuando el doctor lo considere necesario.</p>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                  <line x1="9" y1="10" x2="15" y2="10"/>
+                  <line x1="12" y1="7" x2="12" y2="13"/>
+                </svg>
+              </span>
+              <h3>Seguimiento post-consulta</h3>
+              <p>Acompañamiento breve para resolver dudas después de tu atención inicial.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="price-section" aria-labelledby="price-title">
+        <div class="section-bg section-bg--pricing" aria-hidden="true"></div>
+        <div class="price-card reveal">
+          <p class="price-card__badge">
+            <span class="price-card__badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            </span>
+            OFERTA DE LANZAMIENTO — Precio especial
+          </p>
+
+          <div class="price-card__header">
+            <div>
+              <p class="price-card__label">Consulta médica virtual</p>
+              <p class="price-card__duration">Sesión de 30 minutos · Presencial o Virtual</p>
+            </div>
+            <div class="price-card__amounts">
+              <p class="price-card__old">S/ 99.00</p>
+              <p class="price-card__current">S/ 79<span>.00</span></p>
+            </div>
+          </div>
+
+          <ul class="price-card__includes">
+            <li>
+              <span class="pic__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+              </span>
+              Diagnóstico médico profesional
+            </li>
+            <li>
+              <span class="pic__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              </span>
+              Receta digital (si el médico lo indica)
+            </li>
+            <li>
+              <span class="pic__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </span>
+              Seguimiento post-consulta por WhatsApp
+            </li>
+            <li>
+              <span class="pic__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg>
+              </span>
+              Atención en menos de 2 horas de confirmación
+            </li>
+            <li>
+              <span class="pic__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg>
+              </span>
+              Médicos certificados y verificados
+            </li>
+          </ul>
+
+          <div class="price-card__footer">
+            <p class="price-card__guarantee">
+              <span class="price-card__guarantee-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg>
+              </span>
+              Pago seguro al confirmar · Sin cobros ocultos
+            </p>
+            <a class="button button--primary" href="#reservar">Reservar por S/ 79.00</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="how-it-works" aria-labelledby="hiw-title">
+        <div class="section-bg section-bg--hiw" aria-hidden="true"></div>
+        <div class="section-shell">
+          <div class="hiw__heading section-heading reveal">
+            <p class="eyebrow">Proceso simple</p>
+            <h2 id="hiw-title">¿Cómo funciona?</h2>
+            <p class="hiw__sub">De tu solicitud a tu consulta en 4 pasos simples</p>
+          </div>
+
+          <div class="hiw__steps">
+            <article class="hiw__step reveal" style="--step-delay: 0ms; --step-color: #2563EB;">
+              <div class="hiw__step-top">
+                <span class="hiw__num" aria-hidden="true">01</span>
+                <span class="hiw__dot"></span>
+              </div>
+              <div class="hiw__body">
+                <div class="hiw__img-wrap">
+                  <img src="img/step-1.jpg" alt="Completá el formulario" loading="lazy">
+                </div>
+                <h3>Completá el formulario</h3>
+                <p>Tu nombre, WhatsApp, correo y la fecha que preferís. Tarda menos de 1 minuto.</p>
+              </div>
+            </article>
+
+            <article class="hiw__step reveal" style="--step-delay: 150ms; --step-color: #5B4CF5;">
+              <div class="hiw__step-top">
+                <span class="hiw__num" aria-hidden="true">02</span>
+                <span class="hiw__dot"></span>
+              </div>
+              <div class="hiw__body">
+                <div class="hiw__img-wrap">
+                  <img src="img/step-2.jpg" alt="Te contactamos por WhatsApp" loading="lazy">
+                </div>
+                <h3>Te contactamos</h3>
+                <p>En menos de 2 horas un asesor confirma tu disponibilidad por WhatsApp.</p>
+              </div>
+            </article>
+
+            <article class="hiw__step reveal" style="--step-delay: 300ms; --step-color: #7C3AED;">
+              <div class="hiw__step-top">
+                <span class="hiw__num" aria-hidden="true">03</span>
+                <span class="hiw__dot"></span>
+              </div>
+              <div class="hiw__body">
+                <div class="hiw__img-wrap">
+                  <img src="img/step-3.jpg" alt="Confirmás tu cita médica" loading="lazy">
+                </div>
+                <h3>Confirmás tu cita</h3>
+                <p>Coordinás el pago y recibís el enlace o dirección para tu consulta.</p>
+              </div>
+            </article>
+
+            <article class="hiw__step hiw__step--final reveal" style="--step-delay: 450ms; --step-color: #10B981;">
+              <div class="hiw__step-top">
+                <span class="hiw__num" aria-hidden="true">04</span>
+                <span class="hiw__dot"></span>
+              </div>
+              <div class="hiw__body">
+                <div class="hiw__img-wrap">
+                  <img src="img/step-4.jpg" alt="Tu consulta médica" loading="lazy">
+                </div>
+                <h3>Tu consulta médica</h3>
+                <p>Atención profesional virtual o presencial. Resultados el mismo día.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="hiw__cta reveal">
+            <a class="button button--primary" href="#reservar">Quiero reservar mi cita</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking" id="reservar" aria-labelledby="booking-title">
+        <div class="section-bg section-bg--booking" aria-hidden="true"></div>
+        <div class="booking__inner">
+          <div class="booking__copy reveal">
+            <p class="eyebrow">Reserva rápida</p>
+            <h2 id="booking-title">Reservá tu cita ahora</h2>
+            <p>Completá tus datos y te contactaremos en menos de 2 horas para confirmar disponibilidad.</p>
+
+            <ul class="booking__trust">
+              <li>
+                <span class="bt__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"></path><path d="M9 12l2 2 4-5"></path></svg>
+                </span>
+                <span>Médicos certificados y verificados</span>
+              </li>
+              <li>
+                <span class="bt__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                </span>
+                <span>Datos protegidos y confidenciales</span>
+              </li>
+              <li>
+                <span class="bt__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v4l2.5 2.5"></path></svg>
+                </span>
+                <span>Respuesta en menos de 2 horas</span>
+              </li>
+              <li>
+                <span class="bt__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.61 19a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 3.12 4.18 2 2 0 0 1 5.09 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L9.91 9.91a16 16 0 0 0 6 6l.46-.45a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 23 17.92z"></path></svg>
+                </span>
+                <span>Atención por WhatsApp y videollamada</span>
+              </li>
+            </ul>
+
+            <div class="booking__testimonials">
+              <div class="bt__testimonial">
+                <p>"Me atendieron en 1 hora, el médico fue muy claro y la receta llegó al instante."</p>
+                <span>— María G., Lima</span>
+              </div>
+              <div class="bt__testimonial">
+                <p>"Perfecto para cuando no podés salir. Servicio rápido y profesional."</p>
+                <span>— Carlos R., Arequipa</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card reveal">
+            <form id="booking-form" action="https://formspree.io/f/xdayz1jp" method="POST">
+              <div class="field">
+                <label for="nombre">Nombre completo</label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Ej: María García" required>
+              </div>
+
+              <div class="field">
+                <label for="telefono">WhatsApp</label>
+                <div class="phone-wrap">
+                  <select class="phone-prefix" name="codigo_pais" aria-label="Código de país">
+                    <option value="+51">🇵🇪 +51</option>
+                    <option value="+56">🇨🇱 +56</option>
+                    <option value="+57">🇨🇴 +57</option>
+                    <option value="+54">🇦🇷 +54</option>
+                    <option value="+52">🇲🇽 +52</option>
+                    <option value="+593">🇪🇨 +593</option>
+                    <option value="+591">🇧🇴 +591</option>
+                    <option value="+34">🇪🇸 +34</option>
+                    <option value="+1">🇺🇸 +1</option>
+                  </select>
+                  <input id="telefono" name="telefono" type="tel" autocomplete="tel" placeholder="999 999 999" required>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="email">Correo electrónico</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}" title="Ingresá un correo electrónico válido" required>
+              </div>
+
+              <div class="field">
+                <label for="fecha">Fecha preferida</label>
+                <input id="fecha" name="fecha" type="date" required>
+              </div>
+
+              <div class="field">
+                <label for="horario">Horario preferido</label>
+                <select id="horario" name="horario" required>
+                  <option value="">Seleccioná un horario</option>
+                  <option value="Mañana 8am-12pm">Mañana 8am-12pm</option>
+                  <option value="Tarde 12pm-5pm">Tarde 12pm-5pm</option>
+                  <option value="Noche 5pm-9pm">Noche 5pm-9pm</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="especialidad">Especialidad</label>
+                <select id="especialidad" name="especialidad" required>
+                  <option value="">Seleccioná una especialidad</option>
+                  <option value="Médico General">Médico General</option>
+                  <option value="Pediatría">Pediatría</option>
+                  <option value="Ginecología">Ginecología</option>
+                  <option value="Dermatología">Dermatología</option>
+                  <option value="Psicología">Psicología</option>
+                  <option value="Nutrición">Nutrición</option>
+                </select>
+              </div>
+
+              <div class="field field--full">
+                <label for="motivo">Motivo de consulta</label>
+                <textarea
+                  id="motivo"
+                  name="motivo"
+                  rows="4"
+                  placeholder="Describí brevemente tus síntomas o motivo de consulta"
+                ></textarea>
+              </div>
+
+              <div class="field field--full recaptcha-wrap">
+                <div class="g-recaptcha" data-sitekey="6Lcjcr0sAAAAAHSHbfivrRvdUI3IMyIA5gGdIEY8" data-theme="dark"></div>
+              </div>
+
+              <p class="form-message form-message--error" id="error-message" role="alert">
+                Hubo un error. Por favor intentá nuevamente.
+              </p>
+
+              <p class="form-message form-message--error" id="recaptcha-message" role="alert">
+                Por favor completá el captcha antes de enviar.
+              </p>
+
+              <button class="button button--submit" type="submit">Confirmar reserva</button>
+            </form>
+
+            <div class="success-state" id="success-message" role="status">
+              <span aria-hidden="true">✓</span>
+              <p>¡Tu cita fue reservada! Te contactaremos en menos de 2 horas para confirmar.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <p class="footer__brand">Consultas Médicas Virtuales</p>
+          <a
+            class="footer__whatsapp"
+            href="https://wa.me/51999999999"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 32 32" focusable="false" aria-hidden="true">
+              <path d="M16.02 4a11.9 11.9 0 0 0-10.1 18.2L4 28l6-1.8A11.91 11.91 0 1 0 16.02 4Zm0 21.8c-1.9 0-3.7-.5-5.2-1.5l-.4-.2-3.5 1 1.1-3.4-.2-.4a9.75 9.75 0 1 1 8.2 4.5Zm5.5-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9 0 1.7 1.2 3.3 1.4 3.6.2.2 2.4 3.7 5.9 5.1.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"></path>
+            </svg>
+            +51 999 999 999
+          </a>
+        </div>
+        <div class="footer__bottom">
+          <p>También podés escribirnos por WhatsApp para consultas rápidas</p>
+          <p>© 2026 Consultas Médicas Virtuales</p>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/51999999999"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Escribir por WhatsApp"
+    >
+      <span class="whatsapp-float__tooltip">¡Escribinos ahora!</span>
+      <svg viewBox="0 0 32 32" role="img" focusable="false" aria-hidden="true">
+        <path d="M16.02 4a11.9 11.9 0 0 0-10.1 18.2L4 28l6-1.8A11.91 11.91 0 1 0 16.02 4Zm0 21.8c-1.9 0-3.7-.5-5.2-1.5l-.4-.2-3.5 1 1.1-3.4-.2-.4a9.75 9.75 0 1 1 8.2 4.5Zm5.5-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9 0 1.7 1.2 3.3 1.4 3.6.2.2 2.4 3.7 5.9 5.1.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"></path>
+      </svg>
+    </a>
+
+    <script src="main.js"></script>
+  </body>
+</html>
