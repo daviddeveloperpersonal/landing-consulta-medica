@@ -87,12 +87,12 @@
             <span>Calificación promedio</span>
           </article>
           <article class="stat">
-            <strong>30min</strong>
-            <span>Por sesión</span>
+            <strong>100%</strong>
+            <span>Atención online</span>
           </article>
           <article class="stat">
-            <strong>2hrs</strong>
-            <span>Tiempo de respuesta</span>
+            <strong>Lun–Dom</strong>
+            <span>Disponible toda la semana</span>
           </article>
         </div>
       </section>
@@ -163,8 +163,8 @@
               <p class="price-card__duration">Sesión de 30 minutos · Presencial o Virtual</p>
             </div>
             <div class="price-card__amounts">
-              <p class="price-card__old">S/ 99.00</p>
-              <p class="price-card__current">S/ 79<span>.00</span></p>
+              <p class="price-card__old">S/ 79.00</p>
+              <p class="price-card__current">S/ 39<span>.00</span></p>
             </div>
           </div>
 
@@ -189,12 +189,6 @@
             </li>
             <li>
               <span class="pic__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg>
-              </span>
-              Atención en menos de 2 horas de confirmación
-            </li>
-            <li>
-              <span class="pic__icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg>
               </span>
               Médicos certificados y verificados
@@ -208,7 +202,7 @@
               </span>
               Pago seguro al confirmar · Sin cobros ocultos
             </p>
-            <a class="button button--primary" href="#reservar">Reservar por S/ 79.00</a>
+            <a class="button button--primary" href="#reservar">Reservar por S/ 39.00</a>
           </div>
         </div>
       </section>
@@ -230,10 +224,10 @@
               </div>
               <div class="hiw__body">
                 <div class="hiw__img-wrap">
-                  <img src="img/step-1.jpg" alt="Completá el formulario" loading="lazy">
+                  <img src="img/step-1.jpg" alt="Llena el formulario" loading="lazy">
                 </div>
-                <h3>Completá el formulario</h3>
-                <p>Tu nombre, WhatsApp, correo y la fecha que preferís. Tarda menos de 1 minuto.</p>
+                <h3>Llena el formulario</h3>
+                <p>Tu nombre, WhatsApp, correo y la fecha que prefieres. Tarda menos de 1 minuto.</p>
               </div>
             </article>
 
@@ -247,7 +241,7 @@
                   <img src="img/step-2.jpg" alt="Te contactamos por WhatsApp" loading="lazy">
                 </div>
                 <h3>Te contactamos</h3>
-                <p>En menos de 2 horas un asesor confirma tu disponibilidad por WhatsApp.</p>
+                <p>Un asesor se pondrá en contacto contigo para confirmar tu disponibilidad por WhatsApp.</p>
               </div>
             </article>
 
@@ -260,8 +254,8 @@
                 <div class="hiw__img-wrap">
                   <img src="img/step-3.jpg" alt="Confirmás tu cita médica" loading="lazy">
                 </div>
-                <h3>Confirmás tu cita</h3>
-                <p>Coordinás el pago y recibís el enlace o dirección para tu consulta.</p>
+                <h3>Confirmas tu cita</h3>
+                <p>Coordinas el pago y recibes el enlace o dirección para tu consulta.</p>
               </div>
             </article>
 
@@ -291,8 +285,8 @@
         <div class="booking__inner">
           <div class="booking__copy reveal">
             <p class="eyebrow">Reserva rápida</p>
-            <h2 id="booking-title">Reservá tu cita ahora</h2>
-            <p>Completá tus datos y te contactaremos en menos de 2 horas para confirmar disponibilidad.</p>
+            <h2 id="booking-title">Reserva tu cita ahora</h2>
+            <p>Llena tus datos y te contactaremos a la brevedad para confirmar tu disponibilidad.</p>
 
             <ul class="booking__trust">
               <li>
@@ -311,7 +305,7 @@
                 <span class="bt__icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v4l2.5 2.5"></path></svg>
                 </span>
-                <span>Respuesta en menos de 2 horas</span>
+                <span>Te contactamos a la brevedad</span>
               </li>
               <li>
                 <span class="bt__icon" aria-hidden="true">
@@ -371,7 +365,7 @@
               <div class="field">
                 <label for="horario">Horario preferido</label>
                 <select id="horario" name="horario" required>
-                  <option value="">Seleccioná un horario</option>
+                  <option value="">Selecciona un horario</option>
                   <option value="Mañana 8am-12pm">Mañana 8am-12pm</option>
                   <option value="Tarde 12pm-5pm">Tarde 12pm-5pm</option>
                   <option value="Noche 5pm-9pm">Noche 5pm-9pm</option>
@@ -381,13 +375,12 @@
               <div class="field">
                 <label for="especialidad">Especialidad</label>
                 <select id="especialidad" name="especialidad" required>
-                  <option value="">Seleccioná una especialidad</option>
-                  <option value="Médico General">Médico General</option>
-                  <option value="Pediatría">Pediatría</option>
-                  <option value="Ginecología">Ginecología</option>
-                  <option value="Dermatología">Dermatología</option>
-                  <option value="Psicología">Psicología</option>
-                  <option value="Nutrición">Nutrición</option>
+                  <option value="Médico General" selected>Médico General</option>
+                  <option value="Pediatría" disabled>Pediatría (próximamente)</option>
+                  <option value="Ginecología" disabled>Ginecología (próximamente)</option>
+                  <option value="Dermatología" disabled>Dermatología (próximamente)</option>
+                  <option value="Psicología" disabled>Psicología (próximamente)</option>
+                  <option value="Nutrición" disabled>Nutrición (próximamente)</option>
                 </select>
               </div>
 
@@ -397,7 +390,7 @@
                   id="motivo"
                   name="motivo"
                   rows="4"
-                  placeholder="Describí brevemente tus síntomas o motivo de consulta"
+                  placeholder="Describe brevemente tus síntomas o motivo de consulta"
                 ></textarea>
               </div>
 
@@ -406,7 +399,7 @@
               </div>
 
               <p class="form-message form-message--error" id="error-message" role="alert">
-                Hubo un error. Por favor intentá nuevamente.
+                Hubo un error. Por favor intenta nuevamente.
               </p>
 
               <p class="form-message form-message--error" id="recaptcha-message" role="alert">
@@ -418,7 +411,7 @@
 
             <div class="success-state" id="success-message" role="status">
               <span aria-hidden="true">✓</span>
-              <p>¡Tu cita fue reservada! Te contactaremos en menos de 2 horas para confirmar.</p>
+              <p>¡Tu cita fue reservada! Nos pondremos en contacto contigo para confirmar tu cita.</p>
             </div>
           </div>
         </div>
@@ -431,18 +424,18 @@
           <p class="footer__brand">Consultas Médicas Virtuales</p>
           <a
             class="footer__whatsapp"
-            href="https://wa.me/51999999999"
+            href="https://wa.me/51987960756"
             target="_blank"
             rel="noopener noreferrer"
           >
             <svg viewBox="0 0 32 32" focusable="false" aria-hidden="true">
               <path d="M16.02 4a11.9 11.9 0 0 0-10.1 18.2L4 28l6-1.8A11.91 11.91 0 1 0 16.02 4Zm0 21.8c-1.9 0-3.7-.5-5.2-1.5l-.4-.2-3.5 1 1.1-3.4-.2-.4a9.75 9.75 0 1 1 8.2 4.5Zm5.5-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9 0 1.7 1.2 3.3 1.4 3.6.2.2 2.4 3.7 5.9 5.1.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"></path>
             </svg>
-            +51 999 999 999
+            +51 987 960 756
           </a>
         </div>
         <div class="footer__bottom">
-          <p>También podés escribirnos por WhatsApp para consultas rápidas</p>
+          <p>También puedes escribirnos por WhatsApp para consultas rápidas</p>
           <p>© 2026 Consultas Médicas Virtuales</p>
         </div>
       </div>
@@ -450,7 +443,7 @@
 
     <a
       class="whatsapp-float"
-      href="https://wa.me/51999999999"
+      href="https://wa.me/51987960756"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Escribir por WhatsApp"
